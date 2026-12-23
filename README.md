@@ -2,4 +2,4 @@
 Repository used for performing quick testcases
 
 Step 1.
-Write/Save the following to a file called "DetectMe.txt" on the Desktop of the currently logged on user: X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*
+Write/Save the following to a file called "DetectMe.txt" on the local machine's Desktop of the currently logged on user: X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*
