@@ -9,4 +9,4 @@ Step 2. Write/Save the following to a file called "DetectMe.py" on the local mac
 
 
 Step 3.
-Download and run 'Diagnose.exe' to check for any network connectivity issues.
+Download and run 'Diagnose.exe' to check for network connectivity issues.
